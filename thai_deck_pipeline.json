@@ -1,11 +1,11 @@
 {
   "deck_name": "Aetheria Neo-Thai Art Tarot 78 Cards",
   "style_reference": "00-TheFool-thai.jpg",
-  "updated_at": "2026-12-12T10:44:41.611Z",
+  "updated_at": "2026-12-12T11:05:11.829Z",
   "status_summary": {
     "total": 78,
-    "completed": 72,
-    "pending": 6
+    "completed": 78,
+    "pending": 0
   },
   "cards": [
     {
@@ -517,42 +517,42 @@
       "id": "pentacles-9",
       "name": "Nine of Pentacles",
       "file": "pentacles-09-thai.jpg",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "index": 73,
       "id": "pentacles-10",
       "name": "Ten of Pentacles",
       "file": "pentacles-10-thai.jpg",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "index": 74,
       "id": "pentacles-11",
       "name": "Page of Pentacles",
       "file": "pentacles-11-page-thai.jpg",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "index": 75,
       "id": "pentacles-12",
       "name": "Knight of Pentacles",
       "file": "pentacles-12-knight-thai.jpg",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "index": 76,
       "id": "pentacles-13",
       "name": "Queen of Pentacles",
       "file": "pentacles-13-queen-thai.jpg",
-      "status": "PENDING"
+      "status": "COMPLETED"
     },
     {
       "index": 77,
       "id": "pentacles-14",
       "name": "King of Pentacles",
       "file": "pentacles-14-king-thai.jpg",
-      "status": "PENDING"
+      "status": "COMPLETED"
     }
   ]
 }
