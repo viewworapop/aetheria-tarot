@@ -524,8 +524,16 @@
           </button>
         </nav>
 
-        <!-- Sound Toggle -->
+        <!-- Deck Theme Switcher & Sound Toggle -->
         <div class="flex items-center gap-2">
+          <div class="flex items-center gap-1 bg-[#130e2b]/90 p-1 rounded-xl border border-amber-500/25" title="สลับสไตล์หน้าไพ่ทั้ง 78 ใบ">
+            <button type="button" data-deck-theme="thai" class="deck-theme-btn px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-semibold transition-all bg-gradient-to-r from-amber-500 to-amber-400 text-slate-950 shadow">
+              🇹🇭 ไทยวิจิตร
+            </button>
+            <button type="button" data-deck-theme="nouveau" class="deck-theme-btn px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-medium transition-all text-purple-200/80 hover:text-amber-200">
+              ✨ ยุโรป
+            </button>
+          </div>
           <button id="soundToggleBtn" type="button" title="เปิด/ปิดเสียงเอฟเฟกต์" class="px-2.5 py-1.5 rounded-lg bg-[#151030] border border-amber-500/25 text-xs text-amber-200/90 hover:border-amber-400/60 transition flex items-center gap-1.5">
             <span id="soundIcon">🔊</span>
             <span id="soundLabel" class="hidden md:inline">เสียงเวทมนตร์</span>
@@ -1467,8 +1475,94 @@
       "pentacles-14": "assets/cards/pentacles-14-king-nouveau.jpg"
     };
 
+    const THAI_CUSTOM_IMGS = {
+      "major-0": "assets/cards-thai/00-TheFool-thai.jpg",
+      "major-1": "assets/cards-thai/01-TheMagician-thai.jpg",
+      "major-2": "assets/cards-thai/02-TheHighPriestess-thai.jpg",
+      "major-3": "assets/cards-thai/03-TheEmpress-thai.jpg",
+      "major-4": "assets/cards-thai/04-TheEmperor-thai.jpg",
+      "major-5": "assets/cards-thai/05-TheHierophant-thai.jpg",
+      "major-6": "assets/cards-thai/06-TheLovers-thai.jpg",
+      "major-7": "assets/cards-thai/07-TheChariot-thai.jpg",
+      "major-8": "assets/cards-thai/08-Strength-thai.jpg",
+      "major-9": "assets/cards-thai/09-TheHermit-thai.jpg",
+      "major-10": "assets/cards-thai/10-WheelOfFortune-thai.jpg",
+      "major-11": "assets/cards-thai/11-Justice-thai.jpg",
+      "major-12": "assets/cards-thai/12-TheHangedMan-thai.jpg",
+      "major-13": "assets/cards-thai/13-Death-thai.jpg",
+      "major-14": "assets/cards-thai/14-Temperance-thai.jpg",
+      "major-15": "assets/cards-thai/15-TheDevil-thai.jpg",
+      "major-16": "assets/cards-thai/16-TheTower-thai.jpg",
+      "major-17": "assets/cards-thai/17-TheStar-thai.jpg",
+      "major-18": "assets/cards-thai/18-TheMoon-thai.jpg",
+      "major-19": "assets/cards-thai/19-TheSun-thai.jpg",
+      "major-20": "assets/cards-thai/20-Judgement-thai.jpg",
+      "major-21": "assets/cards-thai/21-TheWorld-thai.jpg",
+      "wands-1": "assets/cards-thai/wands-01-thai.jpg",
+      "wands-2": "assets/cards-thai/wands-02-thai.jpg",
+      "wands-3": "assets/cards-thai/wands-03-thai.jpg",
+      "wands-4": "assets/cards-thai/wands-04-thai.jpg",
+      "wands-5": "assets/cards-thai/wands-05-thai.jpg",
+      "wands-6": "assets/cards-thai/wands-06-thai.jpg",
+      "wands-7": "assets/cards-thai/wands-07-thai.jpg",
+      "wands-8": "assets/cards-thai/wands-08-thai.jpg",
+      "wands-9": "assets/cards-thai/wands-09-thai.jpg",
+      "wands-10": "assets/cards-thai/wands-10-thai.jpg",
+      "wands-11": "assets/cards-thai/wands-11-page-thai.jpg",
+      "wands-12": "assets/cards-thai/wands-12-knight-thai.jpg",
+      "wands-13": "assets/cards-thai/wands-13-queen-thai.jpg",
+      "wands-14": "assets/cards-thai/wands-14-king-thai.jpg",
+      "cups-1": "assets/cards-thai/cups-01-thai.jpg",
+      "cups-2": "assets/cards-thai/cups-02-thai.jpg",
+      "cups-3": "assets/cards-thai/cups-03-thai.jpg",
+      "cups-4": "assets/cards-thai/cups-04-thai.jpg",
+      "cups-5": "assets/cards-thai/cups-05-thai.jpg",
+      "cups-6": "assets/cards-thai/cups-06-thai.jpg",
+      "cups-7": "assets/cards-thai/cups-07-thai.jpg",
+      "cups-8": "assets/cards-thai/cups-08-thai.jpg",
+      "cups-9": "assets/cards-thai/cups-09-thai.jpg",
+      "cups-10": "assets/cards-thai/cups-10-thai.jpg",
+      "cups-11": "assets/cards-thai/cups-11-page-thai.jpg",
+      "cups-12": "assets/cards-thai/cups-12-knight-thai.jpg",
+      "cups-13": "assets/cards-thai/cups-13-queen-thai.jpg",
+      "cups-14": "assets/cards-thai/cups-14-king-thai.jpg",
+      "swords-1": "assets/cards-thai/swords-01-thai.jpg",
+      "swords-2": "assets/cards-thai/swords-02-thai.jpg",
+      "swords-3": "assets/cards-thai/swords-03-thai.jpg",
+      "swords-4": "assets/cards-thai/swords-04-thai.jpg",
+      "swords-5": "assets/cards-thai/swords-05-thai.jpg",
+      "swords-6": "assets/cards-thai/swords-06-thai.jpg",
+      "swords-7": "assets/cards-thai/swords-07-thai.jpg",
+      "swords-8": "assets/cards-thai/swords-08-thai.jpg",
+      "swords-9": "assets/cards-thai/swords-09-thai.jpg",
+      "swords-10": "assets/cards-thai/swords-10-thai.jpg",
+      "swords-11": "assets/cards-thai/swords-11-page-thai.jpg",
+      "swords-12": "assets/cards-thai/swords-12-knight-thai.jpg",
+      "swords-13": "assets/cards-thai/swords-13-queen-thai.jpg",
+      "swords-14": "assets/cards-thai/swords-14-king-thai.jpg",
+      "pentacles-1": "assets/cards-thai/pentacles-01-thai.jpg",
+      "pentacles-2": "assets/cards-thai/pentacles-02-thai.jpg",
+      "pentacles-3": "assets/cards-thai/pentacles-03-thai.jpg",
+      "pentacles-4": "assets/cards-thai/pentacles-04-thai.jpg",
+      "pentacles-5": "assets/cards-thai/pentacles-05-thai.jpg",
+      "pentacles-6": "assets/cards-thai/pentacles-06-thai.jpg",
+      "pentacles-7": "assets/cards-thai/pentacles-07-thai.jpg",
+      "pentacles-8": "assets/cards-thai/pentacles-08-thai.jpg"
+      // PENDING CAP: enable once generated
+      // "pentacles-9": "assets/cards-thai/pentacles-09-thai.jpg",
+      // "pentacles-10": "assets/cards-thai/pentacles-10-thai.jpg",
+      // "pentacles-11": "assets/cards-thai/pentacles-11-page-thai.jpg",
+      // "pentacles-12": "assets/cards-thai/pentacles-12-knight-thai.jpg",
+      // "pentacles-13": "assets/cards-thai/pentacles-13-queen-thai.jpg",
+      // "pentacles-14": "assets/cards-thai/pentacles-14-king-thai.jpg"
+    };
+
     const ALL_TAROT_CARDS = [
-      ...MAJOR_ARCANA_DATA.map((c, i) => ({ ...c, spriteIndex: i })),
+      ...MAJOR_ARCANA_DATA.map((c, i) => ({
+        ...c,
+        spriteIndex: i,
+        customImgThai: THAI_CUSTOM_IMGS[c.id] || undefined
+      })),
       ...MINOR_CARDS_RAW.map((row, idx) => {
         const suit = row[0];
         const num = row[1];
@@ -1484,6 +1578,7 @@
           nameTh: row[3],
           cdnFile: `${prefix}${numStr}.png`,
           customImg: COMPLETED_MINOR_CUSTOM_IMGS[cardId] || undefined,
+          customImgThai: THAI_CUSTOM_IMGS[cardId] || undefined,
           suit: suit,
           element: SUIT_META[suit].element,
           planet: SUIT_META[suit].elementTh,
@@ -1562,14 +1657,21 @@
       if (!card) return "";
       const idx = card.spriteIndex || 0;
 
-      // 1. Full Custom Art Nouveau Illustration (The Fool, Magician, High Priestess, Lovers)
-      if (card.customImg) {
+      // 1. Full Custom Illustration (Siamese Thai / Art Nouveau Deck Switcher)
+      const activeCustomImg =
+        AppState.deckTheme === "thai" && card.customImgThai
+          ? card.customImgThai
+          : card.customImg;
+      if (activeCustomImg) {
+        const fallbackImg =
+          activeCustomImg !== card.customImg && card.customImg ? card.customImg : "";
         return `
           <div class="tarot-card-frame select-none group/card">
             <img
-              src="${card.customImg}"
+              src="${activeCustomImg}"
               alt="${card.nameEn || 'Tarot Card'} - ${card.nameTh || ''}"
               loading="lazy"
+              ${fallbackImg ? `data-fallback="${fallbackImg}" onerror="if(this.dataset.fallback && this.getAttribute('src')!==this.dataset.fallback){this.src=this.dataset.fallback;}"` : ""}
               class="w-full h-full object-cover block select-none pointer-events-none"
             />
             <div class="tarot-inner-gold-border"></div>
@@ -1658,6 +1760,7 @@
       selectedCardIndex: 0,
       allowReversed: true,
       soundEnabled: true,
+      deckTheme: "thai", // "thai" | "nouveau"
       deckOrder: [],
       drawnSlots: [], // Array of { positionIndex, card, reversed, flipped }
       activePickerSlot: 0,
@@ -1665,6 +1768,8 @@
       pickerSuitFilter: "all",
       encyclopediaSuitFilter: "all",
       encSelectedCards: [], // Up to 3 items: { card, reversed }
+      openDetailCardId: null,
+      openDetailReversed: false,
       history: []
     };
 
@@ -2622,6 +2727,8 @@
     function openCardDetailModal(cardId, isReversed = false) {
       const card = ALL_TAROT_CARDS.find((c) => c.id === cardId);
       if (!card) return;
+      AppState.openDetailCardId = cardId;
+      AppState.openDetailReversed = Boolean(isReversed);
       const modal = document.getElementById("cardDetailModal");
       const content = document.getElementById("cardDetailModalContent");
 
@@ -2703,6 +2810,7 @@
       if (toggleBtn && previewBox) {
         toggleBtn.onclick = () => {
           previewBox.classList.toggle("card-reversed-inner");
+          AppState.openDetailReversed = previewBox.classList.contains("card-reversed-inner");
           playMysticSound("flip");
         };
       }
@@ -2871,10 +2979,64 @@
       }, 2800);
     }
 
+    function loadDeckTheme() {
+      try {
+        const saved = localStorage.getItem("aetheria_tarot_deck_theme_v1");
+        if (saved === "thai" || saved === "nouveau") {
+          AppState.deckTheme = saved;
+        }
+      } catch (e) {}
+      syncDeckThemeUI();
+    }
+
+    function syncDeckThemeUI() {
+      document.querySelectorAll(".deck-theme-btn").forEach((b) => {
+        const active = b.getAttribute("data-deck-theme") === AppState.deckTheme;
+        b.className = active
+          ? "deck-theme-btn px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-semibold transition-all bg-gradient-to-r from-amber-500 to-amber-400 text-slate-950 shadow"
+          : "deck-theme-btn px-2.5 py-1 rounded-lg text-[11px] sm:text-xs font-medium transition-all text-purple-200/80 hover:text-amber-200";
+      });
+    }
+
+    function applyDeckTheme(theme) {
+      if (theme !== "thai" && theme !== "nouveau") return;
+      AppState.deckTheme = theme;
+      try {
+        localStorage.setItem("aetheria_tarot_deck_theme_v1", theme);
+      } catch (e) {}
+      syncDeckThemeUI();
+      renderSpreadStage();
+      renderInterpretationSection();
+      renderEncyclopediaThreeCardTray();
+      if (AppState.mainTab === "encyclopedia") {
+        renderEncyclopedia();
+      }
+      const pickerModal = document.getElementById("cardPickerModal");
+      if (pickerModal && !pickerModal.classList.contains("hidden")) {
+        renderPickerGrid();
+      }
+      const detailModal = document.getElementById("cardDetailModal");
+      if (detailModal && !detailModal.classList.contains("hidden") && AppState.openDetailCardId) {
+        openCardDetailModal(AppState.openDetailCardId, AppState.openDetailReversed);
+      }
+      playMysticSound("flip");
+      showToast(
+        theme === "thai"
+          ? "🇹🇭 เปลี่ยนเป็นหน้าไพ่ชุดไทยวิจิตร (78 ใบ)"
+          : "✨ เปลี่ยนเป็นหน้าไพ่ชุด Art Nouveau ยุโรป (78 ใบ)"
+      );
+    }
+
     // ---------------------------------------------------------
     // 10. EVENT DELEGATION & CONTROLLERS
     // ---------------------------------------------------------
     function setupEventListeners() {
+      // Deck Theme Switcher
+      document.querySelectorAll(".deck-theme-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          applyDeckTheme(btn.getAttribute("data-deck-theme"));
+        });
+      });
       // Main Navigation Tabs
       document.querySelectorAll(".main-tab-btn").forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -3164,6 +3326,7 @@
 
       // Picker Modal Controls
       document.getElementById("closeCardModalBtn").addEventListener("click", () => {
+        AppState.openDetailCardId = null;
         document.getElementById("cardDetailModal").classList.add("hidden");
         document.getElementById("cardDetailModal").classList.remove("flex");
       });
@@ -3407,6 +3570,7 @@
       document.querySelectorAll(".shuffle-back-img").forEach((img) => {
         img.src = CARD_BACK_IMAGE;
       });
+      loadDeckTheme();
       setupEventListeners();
       loadHistory();
       initSpreadBoard();

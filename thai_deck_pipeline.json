@@ -1,0 +1,558 @@
+{
+  "deck_name": "Aetheria Neo-Thai Art Tarot 78 Cards",
+  "style_reference": "00-TheFool-thai.jpg",
+  "updated_at": "2026-12-12T10:44:41.611Z",
+  "status_summary": {
+    "total": 78,
+    "completed": 72,
+    "pending": 6
+  },
+  "cards": [
+    {
+      "index": 0,
+      "id": "major-0",
+      "name": "The Fool",
+      "file": "00-TheFool-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 1,
+      "id": "major-1",
+      "name": "The Magician",
+      "file": "01-TheMagician-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 2,
+      "id": "major-2",
+      "name": "The High Priestess",
+      "file": "02-TheHighPriestess-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 3,
+      "id": "major-3",
+      "name": "The Empress",
+      "file": "03-TheEmpress-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 4,
+      "id": "major-4",
+      "name": "The Emperor",
+      "file": "04-TheEmperor-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 5,
+      "id": "major-5",
+      "name": "The Hierophant",
+      "file": "05-TheHierophant-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 6,
+      "id": "major-6",
+      "name": "The Lovers",
+      "file": "06-TheLovers-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 7,
+      "id": "major-7",
+      "name": "The Chariot",
+      "file": "07-TheChariot-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 8,
+      "id": "major-8",
+      "name": "Strength",
+      "file": "08-Strength-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 9,
+      "id": "major-9",
+      "name": "The Hermit",
+      "file": "09-TheHermit-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 10,
+      "id": "major-10",
+      "name": "Wheel of Fortune",
+      "file": "10-WheelOfFortune-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 11,
+      "id": "major-11",
+      "name": "Justice",
+      "file": "11-Justice-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 12,
+      "id": "major-12",
+      "name": "The Hanged Man",
+      "file": "12-TheHangedMan-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 13,
+      "id": "major-13",
+      "name": "Death",
+      "file": "13-Death-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 14,
+      "id": "major-14",
+      "name": "Temperance",
+      "file": "14-Temperance-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 15,
+      "id": "major-15",
+      "name": "The Devil",
+      "file": "15-TheDevil-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 16,
+      "id": "major-16",
+      "name": "The Tower",
+      "file": "16-TheTower-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 17,
+      "id": "major-17",
+      "name": "The Star",
+      "file": "17-TheStar-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 18,
+      "id": "major-18",
+      "name": "The Moon",
+      "file": "18-TheMoon-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 19,
+      "id": "major-19",
+      "name": "The Sun",
+      "file": "19-TheSun-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 20,
+      "id": "major-20",
+      "name": "Judgement",
+      "file": "20-Judgement-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 21,
+      "id": "major-21",
+      "name": "The World",
+      "file": "21-TheWorld-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 22,
+      "id": "wands-1",
+      "name": "Ace of Wands",
+      "file": "wands-01-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 23,
+      "id": "wands-2",
+      "name": "Two of Wands",
+      "file": "wands-02-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 24,
+      "id": "wands-3",
+      "name": "Three of Wands",
+      "file": "wands-03-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 25,
+      "id": "wands-4",
+      "name": "Four of Wands",
+      "file": "wands-04-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 26,
+      "id": "wands-5",
+      "name": "Five of Wands",
+      "file": "wands-05-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 27,
+      "id": "wands-6",
+      "name": "Six of Wands",
+      "file": "wands-06-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 28,
+      "id": "wands-7",
+      "name": "Seven of Wands",
+      "file": "wands-07-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 29,
+      "id": "wands-8",
+      "name": "Eight of Wands",
+      "file": "wands-08-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 30,
+      "id": "wands-9",
+      "name": "Nine of Wands",
+      "file": "wands-09-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 31,
+      "id": "wands-10",
+      "name": "Ten of Wands",
+      "file": "wands-10-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 32,
+      "id": "wands-11",
+      "name": "Page of Wands",
+      "file": "wands-11-page-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 33,
+      "id": "wands-12",
+      "name": "Knight of Wands",
+      "file": "wands-12-knight-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 34,
+      "id": "wands-13",
+      "name": "Queen of Wands",
+      "file": "wands-13-queen-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 35,
+      "id": "wands-14",
+      "name": "King of Wands",
+      "file": "wands-14-king-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 36,
+      "id": "cups-1",
+      "name": "Ace of Cups",
+      "file": "cups-01-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 37,
+      "id": "cups-2",
+      "name": "Two of Cups",
+      "file": "cups-02-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 38,
+      "id": "cups-3",
+      "name": "Three of Cups",
+      "file": "cups-03-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 39,
+      "id": "cups-4",
+      "name": "Four of Cups",
+      "file": "cups-04-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 40,
+      "id": "cups-5",
+      "name": "Five of Cups",
+      "file": "cups-05-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 41,
+      "id": "cups-6",
+      "name": "Six of Cups",
+      "file": "cups-06-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 42,
+      "id": "cups-7",
+      "name": "Seven of Cups",
+      "file": "cups-07-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 43,
+      "id": "cups-8",
+      "name": "Eight of Cups",
+      "file": "cups-08-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 44,
+      "id": "cups-9",
+      "name": "Nine of Cups",
+      "file": "cups-09-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 45,
+      "id": "cups-10",
+      "name": "Ten of Cups",
+      "file": "cups-10-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 46,
+      "id": "cups-11",
+      "name": "Page of Cups",
+      "file": "cups-11-page-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 47,
+      "id": "cups-12",
+      "name": "Knight of Cups",
+      "file": "cups-12-knight-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 48,
+      "id": "cups-13",
+      "name": "Queen of Cups",
+      "file": "cups-13-queen-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 49,
+      "id": "cups-14",
+      "name": "King of Cups",
+      "file": "cups-14-king-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 50,
+      "id": "swords-1",
+      "name": "Ace of Swords",
+      "file": "swords-01-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 51,
+      "id": "swords-2",
+      "name": "Two of Swords",
+      "file": "swords-02-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 52,
+      "id": "swords-3",
+      "name": "Three of Swords",
+      "file": "swords-03-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 53,
+      "id": "swords-4",
+      "name": "Four of Swords",
+      "file": "swords-04-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 54,
+      "id": "swords-5",
+      "name": "Five of Swords",
+      "file": "swords-05-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 55,
+      "id": "swords-6",
+      "name": "Six of Swords",
+      "file": "swords-06-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 56,
+      "id": "swords-7",
+      "name": "Seven of Swords",
+      "file": "swords-07-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 57,
+      "id": "swords-8",
+      "name": "Eight of Swords",
+      "file": "swords-08-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 58,
+      "id": "swords-9",
+      "name": "Nine of Swords",
+      "file": "swords-09-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 59,
+      "id": "swords-10",
+      "name": "Ten of Swords",
+      "file": "swords-10-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 60,
+      "id": "swords-11",
+      "name": "Page of Swords",
+      "file": "swords-11-page-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 61,
+      "id": "swords-12",
+      "name": "Knight of Swords",
+      "file": "swords-12-knight-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 62,
+      "id": "swords-13",
+      "name": "Queen of Swords",
+      "file": "swords-13-queen-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 63,
+      "id": "swords-14",
+      "name": "King of Swords",
+      "file": "swords-14-king-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 64,
+      "id": "pentacles-1",
+      "name": "Ace of Pentacles",
+      "file": "pentacles-01-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 65,
+      "id": "pentacles-2",
+      "name": "Two of Pentacles",
+      "file": "pentacles-02-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 66,
+      "id": "pentacles-3",
+      "name": "Three of Pentacles",
+      "file": "pentacles-03-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 67,
+      "id": "pentacles-4",
+      "name": "Four of Pentacles",
+      "file": "pentacles-04-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 68,
+      "id": "pentacles-5",
+      "name": "Five of Pentacles",
+      "file": "pentacles-05-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 69,
+      "id": "pentacles-6",
+      "name": "Six of Pentacles",
+      "file": "pentacles-06-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 70,
+      "id": "pentacles-7",
+      "name": "Seven of Pentacles",
+      "file": "pentacles-07-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 71,
+      "id": "pentacles-8",
+      "name": "Eight of Pentacles",
+      "file": "pentacles-08-thai.jpg",
+      "status": "COMPLETED"
+    },
+    {
+      "index": 72,
+      "id": "pentacles-9",
+      "name": "Nine of Pentacles",
+      "file": "pentacles-09-thai.jpg",
+      "status": "PENDING"
+    },
+    {
+      "index": 73,
+      "id": "pentacles-10",
+      "name": "Ten of Pentacles",
+      "file": "pentacles-10-thai.jpg",
+      "status": "PENDING"
+    },
+    {
+      "index": 74,
+      "id": "pentacles-11",
+      "name": "Page of Pentacles",
+      "file": "pentacles-11-page-thai.jpg",
+      "status": "PENDING"
+    },
+    {
+      "index": 75,
+      "id": "pentacles-12",
+      "name": "Knight of Pentacles",
+      "file": "pentacles-12-knight-thai.jpg",
+      "status": "PENDING"
+    },
+    {
+      "index": 76,
+      "id": "pentacles-13",
+      "name": "Queen of Pentacles",
+      "file": "pentacles-13-queen-thai.jpg",
+      "status": "PENDING"
+    },
+    {
+      "index": 77,
+      "id": "pentacles-14",
+      "name": "King of Pentacles",
+      "file": "pentacles-14-king-thai.jpg",
+      "status": "PENDING"
+    }
+  ]
+}
